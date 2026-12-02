@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-11-15T13:27:58.842Z",
+  "synced_at": "2026-12-02T01:10:26.563Z",
   "sync_mode": "retreats-events",
   "stale_threshold_days": 28,
   "serpapi_monthly_limit": 180,
@@ -24,10 +24,10 @@
   "search_count": 0,
   "serpapi_calls_used": 50,
   "serpapi_calls_estimated": 50,
-  "retreats_before": 289,
-  "retreats_after": 276,
+  "retreats_before": 276,
+  "retreats_after": 322,
   "retreats_scraped": 276,
-  "events_before": 478,
-  "events_after": 471,
-  "events_scraped": 471
+  "events_before": 471,
+  "events_after": 621,
+  "events_scraped": 488
 }
